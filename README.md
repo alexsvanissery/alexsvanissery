@@ -28,28 +28,8 @@
 
 ## 🛠️ Tech Stack
 
-**Programming Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js" />
-</p>
-
-**Frontend Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,bootstrap" />
-</p>
-
-**Backend & Database**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=django,mysql,sqlite" />
-</p>
-
-**Tools & Platforms**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,bootstrap,django,mysql,sqlite,git,github,vscode,postman&theme=dark" />
 </p>
 
 ---
