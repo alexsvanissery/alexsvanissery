@@ -110,5 +110,5 @@ A Django-based student portal for managing academic activities, attendance, mark
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:004D40,50:008F68,100:00C853&height=100&section=footer" width="100%" />
 </p>
