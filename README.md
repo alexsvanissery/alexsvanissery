@@ -72,16 +72,15 @@ A Django-based student portal for managing academic activities, attendance, mark
 **Technologies:** Python, Django, HTML, CSS, JavaScript, SQL.
 
 ---
-
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alexsvanissery&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexsvanissery&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alexsvanissery&show_icons=true&bg_color=0d1117&title_color=00c853&text_color=c9d1d9&icon_color=00e676&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexsvanissery&layout=compact&bg_color=0d1117&title_color=00c853&text_color=c9d1d9&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=alexsvanissery&theme=tokyonight&hide_border=true" width="70%" />
+  <img src="https://streak-stats.demolab.com?user=alexsvanissery&background=0d1117&ring=00c853&fire=00e676&currStreakLabel=00c853&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=808080&hide_border=true" width="70%" />
 </p>
 
 ---
