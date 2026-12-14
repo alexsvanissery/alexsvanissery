@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=BB86FC&center=true&vCenter=true&width=600&lines=Python+Full+Stack+Developer;Building+Practical+Web+Applications;Always+Learning+New+Technologies" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Python+Full+Stack+Developer;Building+Practical+Web+Applications;Always+Learning+New+Technologies" />
 </p>
 
 <p align="center">
