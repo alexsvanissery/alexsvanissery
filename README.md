@@ -2,7 +2,7 @@
 # 👋 Hi, I'm Alex S Vanissery
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:20002C,50:5A189A,100:9D4EDD&height=200&section=header&text=Alex%20S%20Vanissery&fontSize=40&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Python%20Full%20Stack%20Developer&descAlignY=55&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:004D40,50:008F68,100:00C853&height=200&section=header&text=Alex%20S%20Vanissery&fontSize=40&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Python%20Full%20Stack%20Developer&descAlignY=55&descSize=18" width="100%" />
 </p>
 
 <p align="center">
