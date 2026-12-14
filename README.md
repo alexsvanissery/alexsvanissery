@@ -17,20 +17,43 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Graduate in Electronics & Communication Engineering.
-- 💻 Interested in Python Full Stack Development.
-- 🌱 Currently improving Python, OOP, SQL and web development.
-- 🤖 Exploring AI, Machine Learning and AI-powered applications.
-- 🚀 Interested in building practical, real-world software applications.
-- 🎯 Working towards becoming a skilled Software Developer.
+- 💻 Python Full Stack Developer focused on building web applications.
+- 🌱 Strengthening my skills in Python, OOP, SQL and modern web technologies.
+- 🤖 Exploring AI, Machine Learning and Generative AI.
+- 🚀 Enjoy developing practical projects and learning new technologies.
+- 🎯 Passionate about continuous learning and software development.
 
 ---
+
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,bootstrap,django,mysql,sqlite,git,github,vscode,postman&theme=dark" />
+
+  <b>💻 PROGRAMMING LANGUAGES</b><br/><br/>
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <br/><br/>
+  <b>🎨 FRONT-END</b><br/><br/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/BOOTSTRAP-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+  <br/><br/>
+  <b>⚙️ BACK-END & DATABASE</b><br/><br/>
+  <img src="https://img.shields.io/badge/DJANGO-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DRF-008F68?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <br/><br/>
+  <b>🧰 TOOLS & PLATFORMS</b><br/><br/>
+  <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+
 </p>
+
 
 ---
 
