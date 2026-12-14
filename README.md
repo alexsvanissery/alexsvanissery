@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Python+Full+Stack+Developer;Building+Practical+Web+Applications;Always+Learning+New+Technologies" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Python+Full+Stack+Developer;Building+Practical+Web+Applications;Exploring+AI+%26+Modern+Technologies" />
 </p>
 
 <p align="center">
@@ -20,7 +20,8 @@
 - 🎓 B.Tech Graduate in Electronics & Communication Engineering.
 - 💻 Interested in Python Full Stack Development.
 - 🌱 Currently improving Python, OOP, SQL and web development.
-- 🚀 Interested in building practical applications and exploring AI-powered development.
+- 🤖 Exploring AI, Machine Learning and AI-powered applications.
+- 🚀 Interested in building practical, real-world software applications.
 - 🎯 Working towards becoming a skilled Software Developer.
 
 ---
@@ -45,7 +46,7 @@
   <img src="https://skillicons.dev/icons?i=django,mysql,sqlite" />
 </p>
 
-**Tools**
+**Tools & Platforms**
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
@@ -61,9 +62,14 @@ A full-stack library management application featuring book management, search, p
 
 **Technologies:** Python, Django REST Framework, React, JavaScript, SQLite.
 
-🔗 [Live Demo](https://library-project-1-ajwu.onrender.com)
-
-🔗 [Source Code](https://github.com/alexsvanissery/library-project)
+<p>
+  <a href="https://library-project-1-ajwu.onrender.com">
+    <img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=render&logoColor=white" />
+  </a>
+  <a href="https://github.com/alexsvanissery/library-project">
+    <img src="https://img.shields.io/badge/Source_Code-161B22?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ### 🎓 Student Portal Management System
 
@@ -72,6 +78,7 @@ A Django-based student portal for managing academic activities, attendance, mark
 **Technologies:** Python, Django, HTML, CSS, JavaScript, SQL.
 
 ---
+
 ## 📊 GitHub Analytics
 
 <p align="center">
@@ -91,19 +98,29 @@ A Django-based student portal for managing academic activities, attendance, mark
   <img src="https://gitshine.com/graph?username=alexsvanissery&bg_color=0d1117&color=c9d1d9&line=00c853&point=00e676&area=true&hide_border=true&title_color=00c853" width="100%" />
 </p>
 
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/alexsvanissery/alexsvanissery/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+</p>
+
+---
+
 ## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alex-s-vanissery/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-00C853?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/alexsvanissery">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <i>Always learning. Always building. Always improving.</i>
+  <i>Always learning. Always building. Always improving. 💚</i>
 </p>
 
 <p align="center">
