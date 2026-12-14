@@ -89,10 +89,8 @@ A Django-based student portal for managing academic activities, attendance, mark
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alexsvanissery&theme=tokyo-night&hide_border=true" width="100%" />
+  <img src="https://gitshine.com/graph?username=alexsvanissery&bg_color=0d1117&color=c9d1d9&line=00c853&point=00e676&area=true&hide_border=true&title_color=00c853" width="100%" />
 </p>
-
----
 
 ## 🤝 Connect With Me
 
